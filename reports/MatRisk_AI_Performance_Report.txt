@@ -1,0 +1,160 @@
+======================================================================
+MATRISK AI - MODEL PERFORMANCE REPORT
+======================================================================
+
+Project: MatRisk AI
+Purpose: Materials, Commodity, Infrastructure and Risk Analytics
+
+======================================================================
+1. DATASETS
+======================================================================
+
+DS-1: Materials Dataset - 5,500 rows
+DS-2: Commodity Dataset - 22,952 rows
+DS-3: Infrastructure Dataset - 5,000 rows
+
+======================================================================
+2. MATERIAL INTELLIGENCE
+======================================================================
+
+Matminer / Magpie Features:
+132 generated features
+Final dataset shape: 5500 x 151
+
+Crystal Graph Neural Network (CGNN):
+Test Overall MAE: 27.135792
+Formation Energy MAE: 1.207561
+Band Gap MAE: 2.006523
+Bulk Modulus MAE: 66.456161
+Shear Modulus MAE: 38.872925
+
+Physics-Informed Neural Network (PINN):
+Formation Energy MAE: 1.015247
+Band Gap MAE: 1.430277
+Bulk Modulus MAE: 76.470353
+Shear Modulus MAE: 46.174400
+Physics constraint satisfaction: 100%
+
+======================================================================
+3. TREE-BASED MATERIAL MODEL
+======================================================================
+
+XGBoost:
+Accuracy: 0.6182
+ROC-AUC: 0.6509
+
+LightGBM:
+Accuracy: 0.6209
+ROC-AUC: 0.6448
+
+SHAP explainability completed.
+Top feature: band_gap_eV
+
+======================================================================
+4. COMMODITY FORECASTING + BACKTEST
+======================================================================
+
+Commodity backtest completed.
+Number of commodities: 8
+
+Aluminium: Strategy Return=-0.1158, Market Return=-0.0718, Sharpe=-0.3163
+Cobalt_Index: Strategy Return=-0.1452, Market Return=1.3047, Sharpe=-0.2040
+Copper: Strategy Return=0.0603, Market Return=0.3642, Sharpe=0.2277
+Iron_Ore: Strategy Return=-0.2321, Market Return=-0.0217, Sharpe=-0.3723
+Lithium_ETF: Strategy Return=-0.4449, Market Return=-0.3897, Sharpe=-1.1215
+Nickel: Strategy Return=0.0995, Market Return=0.2080, Sharpe=0.2883
+RareEarth_ETF: Strategy Return=0.3249, Market Return=0.7649, Sharpe=0.5340
+Steel_HRC: Strategy Return=-0.4427, Market Return=-0.4238, Sharpe=-1.2451
+
+======================================================================
+5. INFRASTRUCTURE SURVIVAL MODEL
+======================================================================
+
+Deep Survival Network:
+Test Concordance Index: 0.9856
+High-risk event rate: 6.00%
+Low-risk event rate: 0.40%
+
+======================================================================
+6. CREDIT RISK
+======================================================================
+
+Probability of Default (PD):
+ROC-AUC: 1.0000
+Accuracy: 1.0000
+
+Loss Given Default (LGD):
+MAE: 0.0000
+RMSE: 0.0000
+
+Average PD: 0.0361
+Average LGD: 1.0000
+Average Expected Loss: 0.0109 M
+
+======================================================================
+7. INSURANCE CATASTROPHE RISK
+======================================================================
+
+Expected Loss: 290.1111
+Loss Std Dev: 10.7083
+VaR 95%: 307.7822
+VaR 99%: 315.5017
+VaR 99.5%: 318.8190
+TVaR 99.5%: 322.6275
+Maximum Loss: 331.8108
+Annual Premium: 56.3851
+Loss Ratio: 5.1452
+
+======================================================================
+8. ESG ANALYSIS
+======================================================================
+
+Average Carbon Intensity: 9.4391
+Average ESG Score: 46.8634
+Green Bond Eligibility: 5.00%
+
+======================================================================
+9. EXPLAINABILITY + PHYSICS AUDIT
+======================================================================
+
+Global SHAP: COMPLETED
+Local SHAP: COMPLETED
+Partial Dependence Plots: 10 COMPLETED
+Physics Audit: COMPLETED
+Physics Constraint Satisfaction: 96.22%
+
+======================================================================
+10. RISK SIMULATOR API
+======================================================================
+
+FastAPI Simulator: OPERATIONAL
+Endpoint: POST /simulator/predict
+PD prediction: COMPLETED
+LGD prediction: COMPLETED
+Expected Loss calculation: COMPLETED
+Risk classification: COMPLETED
+
+======================================================================
+11. PROJECT COMPLETION SUMMARY
+======================================================================
+
+Completed Modules: 12 / 14
+Remaining: Final Performance Documentation + Submission
+
+Major Outputs:
+- Materials feature engineering
+- Crystal graph learning
+- Physics-informed learning
+- Tree-based ML
+- Commodity forecasting
+- Infrastructure survival analysis
+- Credit risk
+- Insurance catastrophe modelling
+- ESG analysis
+- Explainable AI
+- Physics constraint auditing
+- Interactive risk simulator
+
+======================================================================
+END OF MATRISK AI PERFORMANCE REPORT
+======================================================================
